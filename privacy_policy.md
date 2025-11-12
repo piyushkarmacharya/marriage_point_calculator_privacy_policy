@@ -2,16 +2,16 @@
 
 **Effective date:** November 12, 2025  
 
-This Privacy Policy explains how the *Marriage Point Calculator* app ("the App") handles information.  
+This Privacy Policy explains how the *Marriage Point Calculator* app handles information.  
 Short version: **we do not collect, transmit, or share any personal data**.  
 The App works fully offline.
 
 ---
 
-## 1. Summary (TL;DR)
+## 1. Summary
 - The App **does not collect or transmit** any personal information.  
 - The App **has no internet access** and does not communicate with any servers.  
-- Any settings or calculation data are stored **only locally on your device** (if the App stores anything at all).  
+- Any settings or calculation data are stored **only locally on your device**.  
 - You can delete the App at any time to remove any local data.
 
 ---
@@ -87,9 +87,7 @@ If you used OS-level backups (e.g., iCloud/Google Drive) and backed up your devi
 ## 10. Contact
 If you have questions about this Privacy Policy, please contact:
 
-`[replace-with-your-email@example.com]`
-
-(Replace the email above with your preferred contact address — or remove the line if you prefer no contact.)
+`piyushkarmacharya65@gmail.com`
 
 ---
 
