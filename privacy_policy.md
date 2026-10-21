@@ -87,7 +87,7 @@ If you used OS-level backups (e.g., iCloud/Google Drive) and backed up your devi
 ## 10. Contact
 If you have questions about this Privacy Policy, please contact:
 
-`piyushkarmacharya65@gmail.com`
+`karmacharyapiyush65@gmail.com`
 
 ---
 
